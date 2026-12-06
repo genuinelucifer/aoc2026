@@ -101,5 +101,5 @@ fn main() {
     println!("Result for '{buf}': {}", rearranged_dist(buf));
 
     let buf = include_str!("input2.txt");
-    println!("Result for part 1: {}", rearranged_dist(buf));
+    println!("Result for part 2: {}", rearranged_dist(buf));
 }
